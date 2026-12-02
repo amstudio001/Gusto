@@ -7,7 +7,6 @@ import interior2 from '../assets/restaurant/interior/Interior2.webp'
 import interior3 from '../assets/restaurant/interior/Interior3.webp'
 import interior4 from '../assets/restaurant/interior/Interior4.webp'
 import barPhoto from '../assets/restaurant/bar/bar.png'
-import newPhoto2 from '../assets/restaurant/interior/newphoto2-web.jpg'
 import newPhoto3 from '../assets/restaurant/interior/newphoto3.webp'
 import newPhoto4 from '../assets/restaurant/interior/newphoto4-web.jpg'
 import atmospherePhoto from '../assets/restaurant/interior/atmosphere.webp'
@@ -25,7 +24,6 @@ const photos = [
   { image: atmospherePhoto, v: 'b', en: 'The atmosphere', ru: 'Атмосфера' },
   { image: interior3, v: 'c', en: 'An evening at the bar', ru: 'Вечер в баре' },
   { image: aboutPhoto, v: '', en: 'The room between courses', ru: 'Зал между блюдами' },
-  { image: newPhoto2, v: 'b', en: 'The renewed dining room', ru: 'Обновлённый зал' },
   { image: cuisinePhoto, v: '', en: 'Italian cuisine', ru: 'Итальянская кухня' },
   { image: interior4, v: 'b', en: 'A seat in the house', ru: 'Место в нашем доме' },
   { image: barPhoto, v: 'c', en: 'Behind the bar', ru: 'За баром' },
