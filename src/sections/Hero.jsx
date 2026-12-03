@@ -8,7 +8,7 @@ export default function Hero() {
   const hy = language === 'hy'
   return (
 <header className="hero">
-  <video className="hero-video" src="/videos/newgusto.MP4" autoPlay muted loop playsInline aria-hidden="true" />
+  <video className="hero-video" src="/videos/newgusto.mp4" autoPlay muted loop playsInline aria-hidden="true" />
   <div className="in">
     <span className="badge">{ru ? 'Прежний Gusto · Теперь с новым интерьером' : hy ? 'Նախկին Gusto-ն՝ նոր ինտերիերով' : 'The former Gusto · Now with a new interior'}</span>
     <img className="hero-logo" src={logo} alt="Gusto logo" width="420" height="139" />
